@@ -1,1 +1,1 @@
-# kocak
+# kocak lu mah
